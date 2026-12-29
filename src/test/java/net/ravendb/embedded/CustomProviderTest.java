@@ -20,7 +20,7 @@ public class CustomProviderTest {
             try (EmbeddedServer embedded = new EmbeddedServer()) {
                 ServerOptions serverOptions = new ServerOptions();
                 configureServerOptions(tempDir, serverOptions);
-                serverOptions.withExternalServer("target/ravendb-server.zip");
+                serverOptions.withExternalServer("target/classes/ravendb-server.zip");
                 embedded.startServer(serverOptions);
 
                 DatabaseOptions databaseOptions = new DatabaseOptions("Test");
